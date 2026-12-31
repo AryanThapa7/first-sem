@@ -1,0 +1,14 @@
+# Compiled programs: ignore files with no extension, keep folders
+*
+!*/
+!*.*
+*.o
+*.out
+*.exe
+*.dSYM/
+
+# Written by file-handling/write_text_file.c
+hello.txt
+
+# macOS
+.DS_Store
